@@ -6,9 +6,9 @@ chapter: false
 pre: " <b> 1. </b> "
 ---
 
-**Trong trang nhật ký này** ghi lại toàn bộ tiến trình công việc trong 8 tuần thực tập tại AWS của chương trình FCAJ BUILDRATHON 2026 FCAJ BUILDRATHON 2026 là chương trình thực tập theo hướng thực hành (learn by building), nơi mỗi thực tập sinh vừa học kiến thức nền tảng về điện toán đám mây, vừa trực tiếp xây dựng một giải pháp trên AWS theo từng giai đoạn. Mỗi tuần có mục tiêu riêng, có nhiệm vụ cần hoàn thành.
+**Trong trang nhật ký này** ghi lại toàn bộ tiến trình công việc trong 12 tuần thực tập tại AWS (`28/09/2026` – `18/12/2026`) của chương trình **First Cloud AI Journey (FCAJ)**. Chương trình thực tập theo hướng thực hành (learn by building), nơi mỗi thực tập sinh vừa học kiến thức nền tảng về điện toán đám mây, vừa trực tiếp xây dựng giải pháp trên AWS theo từng giai đoạn.
 
-Thông thường và cũng là tiêu chuẩn, một worklog được thực hiện trong khoảng 3 tháng (trong suốt thời gian thực tập) với nội dung các tuần như sau:
+Mỗi tuần đều có mục tiêu cụ thể, kế hoạch triển khai theo từng ngày và kết quả đạt được chi tiết như sau:
 
 **Tuần 1:** [Nền tảng AWS, Thiết lập Tài khoản/CLI, Bảo mật IAM, Quản trị Chi phí & VPC Cơ bản](1.1-week1/)
 

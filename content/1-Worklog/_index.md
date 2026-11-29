@@ -6,13 +6,9 @@ chapter: false
 pre: " <b> 1. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy verbatim** for your report, including this warning.
-{{% /notice %}}
+**This worklog** documents the complete 12-week AWS internship progression under the **First Cloud AI Journey (FCAJ)** program (`09/28/2026` – `12/18/2026`), combining cloud architecture fundamentals with hands-on infrastructure implementation across every phase.
 
-**On this page**, you will need to introduce your worklog. **How** did you complete it? How many weeks did you take to complete the program? **What** did you do in those weeks?
-
-Typically, and as a standard, a worklog is carried out over about 3 months (throughout the internship period) with weekly contents as follows:
+Each week outlines clear objectives, a daily breakdown of theory and practical labs, and verified technical outcomes as follows:
 
 **Week 1:** [AWS Foundations, Account/CLI Setup, IAM Security, Cost Governance & Basic VPC](1.1-week1/)
 
